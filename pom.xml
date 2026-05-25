@@ -7,15 +7,15 @@
     <parent>
         <groupId>ca.uhn.hapi.fhir</groupId>
         <artifactId>hapi-fhir</artifactId>
-        <version>7.4.0</version>
+        <version>8.8.0</version>
     </parent>
     <groupId>org.cylab</groupId>
     <artifactId>cylab-hapi-fhir-jpaserver-starter</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0.0</version>
 
     <properties>
-        <maven.compiler.source>11</maven.compiler.source>
-        <maven.compiler.target>11</maven.compiler.target>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
@@ -30,13 +30,13 @@
         <dependency>
             <groupId>ca.uhn.hapi.fhir</groupId>
             <artifactId>org.hl7.fhir.validation</artifactId>
-            <version>6.3.11</version>
+            <version>6.9.8</version>
         </dependency>
 
         <dependency>
             <groupId>org.opencds.cqf.fhir</groupId>
-            <artifactId>cqf-fhir-cr</artifactId>
-            <version>3.4.0</version>
+            <artifactId>cqf-fhir-cr-hapi</artifactId>
+            <version>4.5.1</version>
         </dependency>
 
     </dependencies>
